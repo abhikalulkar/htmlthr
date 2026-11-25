@@ -1,0 +1,31 @@
+*{
+
+    padding: 0;
+    margin:0;
+    color: rgb(255, 119, 119);
+}
+
+p {
+    background-color: aqua;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+p2 {
+
+    background-color: blue;
+    color: white ;
+}
+
+
+#navbar{
+    height: 100px;
+    background-color: #0f1111;
+    color: red;
+}
+
+h1 {
+
+    text-align: center;
+    background-color: brown;
+}
